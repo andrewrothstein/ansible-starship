@@ -1,7 +1,11 @@
 ---
 # vars file for starship
 starship_arch: '{{ ansible_facts["architecture"] }}'
-starship_os: '{{ starship_os_map[ansible_facts["system"]] }}'
+# upstream builds no aarch64-unknown-linux-gnu; its static musl build runs on glibc hosts too
+starship_os: >-
+  {{ "unknown-linux-musl"
+     if (ansible_facts["system"] == "Linux" and ansible_facts["architecture"] == "aarch64")
+     else starship_os_map[ansible_facts["system"]] }}
 starship_platform: '{{ starship_arch }}-{{ starship_os }}'
 starship_archive: starship-{{ starship_platform }}.{{ starship_archive_type }}
 starship_tmp_archive: /tmp/{{ starship_archive }}
