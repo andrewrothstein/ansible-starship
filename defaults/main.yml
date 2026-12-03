@@ -1,6 +1,6 @@
 ---
 # defaults file for starship
-starship_ver: v1.24.2
+starship_ver: v1.27.0
 starship_mirror: https://github.com/starship/starship/releases/download
 starship_os_map:
   Linux: unknown-linux-gnu
@@ -580,3 +580,71 @@ starship_checksums:
     aarch64-pc-windows-msvc: sha256:b04e006742a6d116d00b231d09dd6c5f7cf949a718512a72f201e3b0c0ce30d6
     # https://github.com/starship/starship/releases/download/v1.24.2/starship-arm-unknown-linux-musleabihf.tar.gz.sha256
     arm-unknown-linux-musleabihf: sha256:1df5e6ff76725c72c049484863612a165eb0101fd372b28a3c45e4f38dcbe4ab
+  v1.25.0:
+    # https://github.com/starship/starship/releases/download/v1.25.0/starship-x86_64-apple-darwin.tar.gz.sha256
+    x86_64-apple-darwin: sha256:05421bfc05ed00394ec4a7ea20213bd9920b2858713cbe1ddf257ebcebf5da88
+    # https://github.com/starship/starship/releases/download/v1.25.0/starship-x86_64-pc-windows-msvc.zip.sha256
+    x86_64-pc-windows-msvc: sha256:6c21422d1b786ed49937adcb3f23bebd169d32fef9b72ae8e77dc1bdb4c2acf1
+    # https://github.com/starship/starship/releases/download/v1.25.0/starship-x86_64-unknown-linux-gnu.tar.gz.sha256
+    x86_64-unknown-linux-gnu: sha256:025a6540717a20d2545410c0108caf216a6a14ab2cce91a473d91ed42762bc6b
+    # https://github.com/starship/starship/releases/download/v1.25.0/starship-x86_64-unknown-linux-musl.tar.gz.sha256
+    x86_64-unknown-linux-musl: sha256:0169f187e927a0ee9abf41bb80e316717fea6e37e404267bca5134c6ea10c0ed
+    # https://github.com/starship/starship/releases/download/v1.25.0/starship-aarch64-apple-darwin.tar.gz.sha256
+    aarch64-apple-darwin: sha256:365301b5f4938322a9f378764b4bc640048bca7d6ac28eaabd406cadd6fc703a
+    # https://github.com/starship/starship/releases/download/v1.25.0/starship-aarch64-unknown-linux-musl.tar.gz.sha256
+    aarch64-unknown-linux-musl: sha256:68ffcb75582e5ed336b43598bb4d8ecc4ec994ea26eac7955d3d378f1375da34
+    # https://github.com/starship/starship/releases/download/v1.25.0/starship-aarch64-pc-windows-msvc.zip.sha256
+    aarch64-pc-windows-msvc: sha256:e4ff9acfab812759871b842f4b99b461924f0a758de21b47471c7a5a0f6c6b8e
+    # https://github.com/starship/starship/releases/download/v1.25.0/starship-arm-unknown-linux-musleabihf.tar.gz.sha256
+    arm-unknown-linux-musleabihf: sha256:edc09c45f72abf7ae7dd379d7b6ef227e085585921adce6ace66d5db869f2b48
+  v1.25.1:
+    # https://github.com/starship/starship/releases/download/v1.25.1/starship-x86_64-apple-darwin.tar.gz.sha256
+    x86_64-apple-darwin: sha256:f86fbe7a3b9f262bcf34ca61e9e996243da511c5500dcd81a1e4daa542869276
+    # https://github.com/starship/starship/releases/download/v1.25.1/starship-x86_64-pc-windows-msvc.zip.sha256
+    x86_64-pc-windows-msvc: sha256:a07cf3e428afab09324e510fb786041ebcc491a68b1ca6fba044c5a461f9b017
+    # https://github.com/starship/starship/releases/download/v1.25.1/starship-x86_64-unknown-linux-gnu.tar.gz.sha256
+    x86_64-unknown-linux-gnu: sha256:4488c11ca632327d1f1f16fb2f102c0646094c35479cd5435991385da43c61ac
+    # https://github.com/starship/starship/releases/download/v1.25.1/starship-x86_64-unknown-linux-musl.tar.gz.sha256
+    x86_64-unknown-linux-musl: sha256:c6ddd3ecb9c0071a2ad38d98cee748160066b7c4f197421268058f4a5d6f8504
+    # https://github.com/starship/starship/releases/download/v1.25.1/starship-aarch64-apple-darwin.tar.gz.sha256
+    aarch64-apple-darwin: sha256:1062a2363489b9335529b83204472f02633c08fc3609f1b325be5eba36feb631
+    # https://github.com/starship/starship/releases/download/v1.25.1/starship-aarch64-unknown-linux-musl.tar.gz.sha256
+    aarch64-unknown-linux-musl: sha256:01517aab398959ea9ea73bdb4f032ea4dbb51dff5c8e5eb05b4a1b9b7ab872b8
+    # https://github.com/starship/starship/releases/download/v1.25.1/starship-aarch64-pc-windows-msvc.zip.sha256
+    aarch64-pc-windows-msvc: sha256:d5b3598cb1392be74508b5e5fe3583cbcad307e7788dad804c7bf2e9ab84b663
+    # https://github.com/starship/starship/releases/download/v1.25.1/starship-arm-unknown-linux-musleabihf.tar.gz.sha256
+    arm-unknown-linux-musleabihf: sha256:1aa14d0142fe6da17b7a50ef4641b0512d144f7b37d9efce883fe20d808165cf
+  v1.26.0:
+    # https://github.com/starship/starship/releases/download/v1.26.0/starship-x86_64-apple-darwin.tar.gz.sha256
+    x86_64-apple-darwin: sha256:5548f406a4b6f5695903bdea83f77ce47ec12c8c0e62dabd33122d8f133e4207
+    # https://github.com/starship/starship/releases/download/v1.26.0/starship-x86_64-pc-windows-msvc.zip.sha256
+    x86_64-pc-windows-msvc: sha256:690021e22f2bf2c57d5867dc0fababe5e55e714c26942bd909ffddb6c5df42f2
+    # https://github.com/starship/starship/releases/download/v1.26.0/starship-x86_64-unknown-linux-gnu.tar.gz.sha256
+    x86_64-unknown-linux-gnu: sha256:321f0dd7af8340a5f2e6a8fec6538a04f617486f9ec70d878f91c09cd8deef22
+    # https://github.com/starship/starship/releases/download/v1.26.0/starship-x86_64-unknown-linux-musl.tar.gz.sha256
+    x86_64-unknown-linux-musl: sha256:b7c232b0e8249d8e55a40beb79c5c43a7d370f3f9408bd215deb0170daeaadf3
+    # https://github.com/starship/starship/releases/download/v1.26.0/starship-aarch64-apple-darwin.tar.gz.sha256
+    aarch64-apple-darwin: sha256:c40b27b11f580411e068f2fa6c1be7830a387c0bc47a94d1d37f32b054c5361d
+    # https://github.com/starship/starship/releases/download/v1.26.0/starship-aarch64-unknown-linux-musl.tar.gz.sha256
+    aarch64-unknown-linux-musl: sha256:dc30189378d2f2e287384e8a692d3f95ad1df64cf0e8c36aa9201516028aed6b
+    # https://github.com/starship/starship/releases/download/v1.26.0/starship-aarch64-pc-windows-msvc.zip.sha256
+    aarch64-pc-windows-msvc: sha256:52e60a2182aed66af225401d8906b2eb8cd2a08d206c7304d503c2cf44345f77
+    # https://github.com/starship/starship/releases/download/v1.26.0/starship-arm-unknown-linux-musleabihf.tar.gz.sha256
+    arm-unknown-linux-musleabihf: sha256:c7bd93b1cfb87dd4e531d100b4f87cb77eee9eb2982d9428940bc006db4ab689
+  v1.27.0:
+    # https://github.com/starship/starship/releases/download/v1.27.0/starship-x86_64-apple-darwin.tar.gz.sha256
+    x86_64-apple-darwin: sha256:344e4d38787e0aa86dd522ae5462e6fb6da1227691f81a79ffed480a4563ccb3
+    # https://github.com/starship/starship/releases/download/v1.27.0/starship-x86_64-pc-windows-msvc.zip.sha256
+    x86_64-pc-windows-msvc: sha256:7764f861805376af2812dd78c84fadc16b714cf3f346baed9b597bfda8484403
+    # https://github.com/starship/starship/releases/download/v1.27.0/starship-x86_64-unknown-linux-gnu.tar.gz.sha256
+    x86_64-unknown-linux-gnu: sha256:3b94758850901717eb36aa1b53f8492c1322506ec6d41273bc6151e79ed8e4a1
+    # https://github.com/starship/starship/releases/download/v1.27.0/starship-x86_64-unknown-linux-musl.tar.gz.sha256
+    x86_64-unknown-linux-musl: sha256:10c8eb4cb3b761d9bf59ea828444c2dab36c900b7d69a69e08814b286969df89
+    # https://github.com/starship/starship/releases/download/v1.27.0/starship-aarch64-apple-darwin.tar.gz.sha256
+    aarch64-apple-darwin: sha256:5362da8cb2928f98f3ce0ffda697cf0f8de70081db000dae316d6d3a404f6cf0
+    # https://github.com/starship/starship/releases/download/v1.27.0/starship-aarch64-unknown-linux-musl.tar.gz.sha256
+    aarch64-unknown-linux-musl: sha256:341f5cbf24699fa0b27ec88965ad25f862ea09e15d35a543fd6ffdff1d2aa00d
+    # https://github.com/starship/starship/releases/download/v1.27.0/starship-aarch64-pc-windows-msvc.zip.sha256
+    aarch64-pc-windows-msvc: sha256:1822b6cf1af28071b056976d3f445359d61df324918ffe76c6d0f851eef9366f
+    # https://github.com/starship/starship/releases/download/v1.27.0/starship-arm-unknown-linux-musleabihf.tar.gz.sha256
+    arm-unknown-linux-musleabihf: sha256:33531a104304e8f36e1f78657039246ebb730e4c53a7ccdf8c94c0e3630bf6b4
