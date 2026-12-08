@@ -1,6 +1,6 @@
 ---
 # defaults file for starship
-starship_ver: v1.27.0
+starship_ver: v1.28.0
 starship_mirror: https://github.com/starship/starship/releases/download
 starship_os_map:
   Linux: unknown-linux-gnu
@@ -648,3 +648,20 @@ starship_checksums:
     aarch64-pc-windows-msvc: sha256:1822b6cf1af28071b056976d3f445359d61df324918ffe76c6d0f851eef9366f
     # https://github.com/starship/starship/releases/download/v1.27.0/starship-arm-unknown-linux-musleabihf.tar.gz.sha256
     arm-unknown-linux-musleabihf: sha256:33531a104304e8f36e1f78657039246ebb730e4c53a7ccdf8c94c0e3630bf6b4
+  v1.28.0:
+    # https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-apple-darwin.tar.gz.sha256
+    x86_64-apple-darwin: sha256:bd4eca9c15938f848002e8c87b33d5a6eb15d4126e20049482bbd1186623a55c
+    # https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-pc-windows-msvc.zip.sha256
+    x86_64-pc-windows-msvc: sha256:072c2829e53d009b32bfa11a176900c2e7ee8348245bcc5b48e4f283519be227
+    # https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-unknown-linux-gnu.tar.gz.sha256
+    x86_64-unknown-linux-gnu: sha256:354eb37cf2e7ccbaead900d07e7b2f20e3e981ad0b2e6ea1390572fc5cb1d136
+    # https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-unknown-linux-musl.tar.gz.sha256
+    x86_64-unknown-linux-musl: sha256:fbb1a6b10f148b0cc7a174601430d0f29b80df2a115f2ab2cfc3b1c744df0e04
+    # https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-apple-darwin.tar.gz.sha256
+    aarch64-apple-darwin: sha256:216b41285a4e07ba8029ecc3e084f7c695186c274f4ae157d8787de25d93498e
+    # https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-unknown-linux-musl.tar.gz.sha256
+    aarch64-unknown-linux-musl: sha256:d29296faadd11db877086492dca0a3e8bb042ddaf9c3501323102a35ea20a499
+    # https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-pc-windows-msvc.zip.sha256
+    aarch64-pc-windows-msvc: sha256:79d95a4bc7158974e014000c5eaf9e8ec8b0d8747f412e75490c563d8bc5eb27
+    # https://github.com/starship/starship/releases/download/v1.28.0/starship-arm-unknown-linux-musleabihf.tar.gz.sha256
+    arm-unknown-linux-musleabihf: sha256:c3f587e1fc7fc0c1f2149964fc320485e043a8ca47d0affc91f217df31bd288a
