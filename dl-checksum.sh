@@ -40,6 +40,6 @@ dl_ver() {
     dl "$ver" arm unknown-linux-musleabihf
 }
 
-for v in "${@:-v1.28.0}"; do
+for v in "${@:-v1.28.1}"; do
     dl_ver "$v"
 done
